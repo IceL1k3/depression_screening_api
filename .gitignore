@@ -1,0 +1,48 @@
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+ENV/
+
+# Кэш Python и скомпилированные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Тесты и отчёты покрытия (pytest)
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Переменные окружения и секреты (API ключи)
+.env
+.env.local
+.env.*.local
+
+# Настройки IDE (VS Code)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Временные файлы, логи и локальные БД
+*.log
+*.sqlite3
+*.db
+temp/
+tmp/
+
+# Тяжёлые веса моделей и датасеты (если не хранятся в Git LFS)
+# Раскомментируйте нужные расширения, если веса лежат локально:
+# *.pt
+# *.pth
+# *.onnx
+# *.bin
+# *.safetensors
+# data/
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
